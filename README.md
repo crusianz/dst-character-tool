@@ -4,7 +4,7 @@ Don't Starve Together 캐릭터 모드 제작 프로그램입니다. Windows 10 
 
 ## 받기
 
-1. [최신 버전](../../releases/latest)에서 `DST_Character_Tool.zip`을 받습니다.
+1. [DST_Character_Tool.zip](../../raw/main/DST_Character_Tool.zip)을 받습니다.
 2. 압축을 풀고 `DST_Character_Tool.exe`를 실행합니다.
 3. 자세한 사용법은 ZIP 안의 `사용법.txt`에 있습니다.
 
